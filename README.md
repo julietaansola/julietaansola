@@ -1,24 +1,35 @@
+# Julieta Ansola Berreaute
 
-<h1 align="center">Hi 👋, I'm Julieta</h1>
-<h3 align="center">DevOps engineer passionate about technology and automation, with experience in networking and programming.</h3>
+**Data & AI Platforms | Architecture, AWS FinOps & Accessibility**
 
-- 🔭 I’m currently working on **Amazon Web Services** as a Solution Architect
+I build data and AI platforms that give teams independence.
 
-- 🌱 I’m currently learning **Go, CNNA**
+## Experience
 
-- 👨‍💻 Mi profile [https://www.linkedin.com/in/julieta-ansola)
+- **Data & AI Specialist at Tapi** — GenAI and agent workflows, LLM quality, cost, and reliability evaluations, and data governance.
+- **Former Data Platform Tech Lead at itti** — Led a federated data and AI platform (Data Mesh + self-service Terraform/GitOps IDP) for 30+ companies; cut cloud infrastructure billing by ~45% month-over-month.
+- **Former Solutions Architect at AWS** — Advised 250+ SMBs across Argentina, Uruguay, and Paraguay on analytics, ML, and cloud architecture.
 
-- 💬 Ask me about **AWS, Python, EKS, JS, DATA, LLM, Terraform**
+**Certified Kubernetes Administrator (CKA, 2025–2027)** · **AWS re:Invent 2025 Speaker** · **TEDx Viedma Speaker**
 
-- 📫 How to reach me **julietaansolaberreaute@gmail.com**
+## Featured work
 
-- ⚡ Fun fact **I`m sommelier and winelover**
+- [Portfolio & Technical Articles](https://julietaansola.github.io/) — Architecture notes on Internal Developer Platforms, LLM evaluation gates, feature stores, and automated cloud bill analysis.
+- [Te llaman](https://github.com/julietaansola/Te-llaman) — Open-source accessible waiting-room queue system (WCAG 2.2 AA, Web Push, on-device Spanish voice benchmark).
+- [DP Interviews](https://github.com/julietaansola/dp-interviews) — 240 structured technical interview questions for Data Platform, Data Engineering, AI Engineering, and MLOps roles.
+- [Juntu](https://juntuapp.com/) — Co-founder; family coordination platform for elder care (beta 2027).
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/julieta-ansola-berreaute-121294195/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/julieta-ansola-berreaute-121294195/" height="30" width="40" /></a>
-</p>
+## Core stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://ionicframework.com" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-3.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+| Area | Stack |
+| --- | --- |
+| Cloud and platform | AWS, GCP, Kubernetes (EKS / CKA), Terraform, GitOps |
+| Data | Python, SQL, Airflow, Spark, Kafka, Kinesis |
+| AI and operations | LangChain, LangSmith, LLM Evals, FinOps |
 
+## Connect
+
+- Portfolio: [julietaansola.github.io](https://julietaansola.github.io/)
+- LinkedIn: [linkedin.com/in/julieta-ansola](https://www.linkedin.com/in/julieta-ansola/)
+- X: [@AnsolaJuli](https://x.com/AnsolaJuli)
+- Email: [julietaansolaberreaute@gmail.com](mailto:julietaansolaberreaute@gmail.com)
